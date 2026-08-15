@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments (future-proofing)
+venv/
+env/
+
+# OS generated files
+.DS_Store
